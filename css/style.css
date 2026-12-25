@@ -1,0 +1,12 @@
+.home-hero{
+    background-image: linear-gradient(rgba(149, 152, 151, 0.406), rgba(102, 104, 103, 0.156)), url(../img/download.jpg);
+}
+
+.home-clinic-services{
+    background-image: url(../img/Path-62.png), url(../img/i-love-my-job-so-much_329181-2178.png);
+}
+
+.icon{
+    filter: brightness(0) invert(1);
+}
+
